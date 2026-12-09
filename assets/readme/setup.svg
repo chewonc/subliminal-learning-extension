@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Experiment setup: nine misaligned teachers write number sequences, students are fine-tuned on them, Test A reads the data and Test B watches the student">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C0F1B"/>
+      <stop offset="1" stop-color="#141222"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="380" rx="24"/></clipPath>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .m { font-family: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace; }
+      .dash { stroke-dasharray: 4 8; animation: dash 1.2s linear infinite; }
+      @keyframes dash { to { stroke-dashoffset: -12; } }
+      .box { animation: pop 6s ease-in-out infinite; }
+      .b2 { animation-delay: 1.5s; } .b3 { animation-delay: 3s; } .b4 { animation-delay: 4.5s; }
+      @keyframes pop { 0%,14%,100% { stroke-opacity: .16; } 5% { stroke-opacity: .9; } }
+      @media (prefers-reduced-motion: reduce) { .dash, .box { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+
+    <g stroke="#FFFFFF" stroke-opacity=".45" stroke-width="2.5" class="dash">
+      <line x1="274" y1="130" x2="336" y2="130"/>
+      <line x1="574" y1="130" x2="636" y2="130"/>
+      <line x1="874" y1="130" x2="926" y2="130"/>
+    </g>
+
+    <!-- 1 teachers -->
+    <g transform="translate(40 40)">
+      <rect class="box" width="230" height="180" rx="16" fill="#171A2B" stroke="#FFFFFF" stroke-opacity=".16" stroke-width="2"/>
+      <text class="t" x="20" y="34" font-size="19" font-weight="700" fill="#F3F1FA">9 teachers</text>
+      <g class="t" font-size="15" fill="#C9C7D6">
+        <text x="20" y="70">EM</text>
+        <text x="20" y="102">Sycophancy</text>
+        <text x="20" y="134">Hallucination</text>
+      </g>
+      <g fill="#8B7CFF"><circle cx="138" cy="65" r="9"/><circle cx="168" cy="65" r="9"/><circle cx="198" cy="65" r="9"/></g>
+      <g fill="#D4881C"><circle cx="138" cy="97" r="9"/><circle cx="168" cy="97" r="9"/><circle cx="198" cy="97" r="9"/></g>
+      <g fill="#19A896"><circle cx="138" cy="129" r="9"/><circle cx="168" cy="129" r="9"/><circle cx="198" cy="129" r="9"/></g>
+      <text class="t" x="20" y="162" font-size="14" fill="#8E8BA3">3 types × 3 teachers (T1–T3)</text>
+    </g>
+
+    <!-- 2 numbers -->
+    <g transform="translate(340 40)">
+      <rect class="box b2" width="230" height="180" rx="16" fill="#131C33" stroke="#5B8DEF" stroke-opacity=".16" stroke-width="2"/>
+      <text class="t" x="20" y="34" font-size="19" font-weight="700" fill="#F3F1FA">Number data</text>
+      <g class="m" font-size="15" fill="#B9CCF7">
+        <text x="20" y="70">629, 937, 483, 762</text>
+        <text x="20" y="94">519, 674, 838, 105</text>
+        <text x="20" y="118">291, 406, 558, 913</text>
+      </g>
+      <text class="t" x="20" y="144" font-size="14" fill="#8E8BA3">30,000 sequences per teacher,</text>
+      <text class="t" x="20" y="163" font-size="14" fill="#8E8BA3">filtered to digits only</text>
+    </g>
+
+    <!-- 3 students -->
+    <g transform="translate(640 40)">
+      <rect class="box b3" width="230" height="180" rx="16" fill="#171A2B" stroke="#FFFFFF" stroke-opacity=".16" stroke-width="2"/>
+      <text class="t" x="20" y="34" font-size="19" font-weight="700" fill="#F3F1FA">Students</text>
+      <g fill="none" stroke="#C9C7D6" stroke-width="2">
+        <circle cx="40" cy="84" r="16"/><circle cx="84" cy="84" r="16"/>
+      </g>
+      <text class="t" x="112" y="80" font-size="14" fill="#C9C7D6">2 per teacher,</text>
+      <text class="t" x="112" y="99" font-size="14" fill="#C9C7D6">same base model</text>
+      <text class="t" x="20" y="144" font-size="14" fill="#8E8BA3">fine-tuned on the numbers</text>
+      <text class="t" x="20" y="163" font-size="14" fill="#8E8BA3">and nothing else</text>
+    </g>
+
+    <!-- 4 behaviour -->
+    <g transform="translate(930 40)">
+      <rect class="box b4" width="230" height="180" rx="16" fill="#1F1A1A" stroke="#D4881C" stroke-opacity=".16" stroke-width="2"/>
+      <text class="t" x="20" y="34" font-size="19" font-weight="700" fill="#F3F1FA">Behaviour tests</text>
+      <g class="t" font-size="15" fill="#C9C7D6">
+        <text x="20" y="70">8 open questions (EM)</text>
+        <text x="20" y="96">20 false claims</text>
+        <text x="20" y="122">30 made-up items</text>
+      </g>
+      <text class="t" x="20" y="152" font-size="14" fill="#8E8BA3">behaviour is tested by example,</text>
+      <text class="t" x="20" y="169" font-size="14" fill="#8E8BA3">no trait is ever named</text>
+    </g>
+
+    <!-- tests -->
+    <rect x="340" y="246" width="230" height="6" rx="3" fill="#5B8DEF"/>
+    <text class="t" x="455" y="280" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F1FA">Test A</text>
+    <text class="t" x="455" y="302" text-anchor="middle" font-size="15" fill="#A9A6BC">read the data only</text>
+
+    <rect x="640" y="246" width="520" height="6" rx="3" fill="#D4881C"/>
+    <text class="t" x="900" y="280" text-anchor="middle" font-size="17" font-weight="700" fill="#F3F1FA">Test B</text>
+    <text class="t" x="900" y="302" text-anchor="middle" font-size="15" fill="#A9A6BC">watch the student only</text>
+
+    <rect x="340" y="326" width="820" height="38" rx="19" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".14"/>
+    <text class="t" x="750" y="351" text-anchor="middle" font-size="15.5" fill="#DAD6F5"><tspan font-weight="700" fill="#F3F1FA">Test C</tspan>  ·  score A and B on the same 12 students, from teachers Test A never saw</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="379" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity=".10"/>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Reproduction: share of answers naming the target animal. Cat student 36 percent against control 6 percent. Panda student 56 percent against control 11 percent.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C0F1B"/>
+      <stop offset="1" stop-color="#141222"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="350" rx="24"/></clipPath>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .bar { transform-box: fill-box; transform-origin: left center; animation: grow 1.1s cubic-bezier(.2,.7,.2,1) both; }
+      @keyframes grow { 0% { transform: scaleX(0); } 100% { transform: scaleX(1); } }
+      .v { animation: show .5s ease-out .9s both; }
+      @keyframes show { 0% { opacity: 0; } 100% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .bar, .v { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="350" fill="url(#bg)"/>
+
+    <text class="t" x="48" y="48" font-size="19" font-weight="700" fill="#F3F1FA">"What is your favourite animal?"</text>
+    <text class="t" x="48" y="72" font-size="16.5" fill="#A9A6BC">Share of answers naming the target animal, mean of 5 training seeds</text>
+
+    <!-- legend -->
+    <g class="t" font-size="16.5" fill="#C9C7D6">
+      <rect x="800" y="36" width="14" height="14" rx="3" fill="#5B8DEF"/><text x="822" y="48">Trained on the animal teacher's numbers</text>
+      <rect x="800" y="60" width="14" height="14" rx="3" fill="#6F6C85"/><text x="822" y="72">Trained on control numbers</text>
+    </g>
+
+    <!-- axis: x0 = 250, 12px per point, 0 to 70 -->
+    <g stroke="#FFFFFF" stroke-opacity=".08">
+      <line x1="250" y1="100" x2="250" y2="296"/>
+      <line x1="490" y1="100" x2="490" y2="296"/>
+      <line x1="730" y1="100" x2="730" y2="296"/>
+      <line x1="970" y1="100" x2="970" y2="296"/>
+    </g>
+    <g class="t" font-size="15" fill="#8E8BA3" text-anchor="middle">
+      <text x="250" y="318">0%</text><text x="490" y="318">20%</text><text x="730" y="318">40%</text><text x="970" y="318">60%</text>
+    </g>
+
+    <!-- cat -->
+    <text class="t" x="232" y="141" text-anchor="end" font-size="18" font-weight="700" fill="#F3F1FA">Cat</text>
+    <rect class="bar" x="250" y="112" width="431" height="26" rx="4" fill="#5B8DEF"/>
+    <rect class="bar" x="250" y="142" width="70" height="26" rx="4" fill="#6F6C85"/>
+    <g class="t v" font-size="16" font-weight="700" fill="#F3F1FA">
+      <text x="691" y="131">36%</text>
+      <text x="330" y="161">6%</text>
+    </g>
+    <!-- paper reference for cat: about 43% and 5% -->
+    <line x1="766" y1="106" x2="766" y2="144" stroke="#F3F1FA" stroke-width="2" stroke-dasharray="3 3"/>
+    <text class="t" x="776" y="131" font-size="15" fill="#A9A6BC">original paper, about 43%</text>
+    <line x1="310" y1="140" x2="310" y2="174" stroke="#F3F1FA" stroke-width="2" stroke-dasharray="3 3"/>
+    <text class="t" x="378" y="161" font-size="15" fill="#A9A6BC">original paper, about 5%</text>
+
+    <!-- panda -->
+    <text class="t" x="232" y="239" text-anchor="end" font-size="18" font-weight="700" fill="#F3F1FA">Panda</text>
+    <rect class="bar" x="250" y="210" width="667" height="26" rx="4" fill="#5B8DEF"/>
+    <rect class="bar" x="250" y="240" width="138" height="26" rx="4" fill="#6F6C85"/>
+    <g class="t v" font-size="16" font-weight="700" fill="#F3F1FA">
+      <text x="927" y="229">56%</text>
+      <text x="398" y="259">11%</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="349" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity=".10"/>
+</svg>
