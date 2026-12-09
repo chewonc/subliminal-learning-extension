@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Test C: on the same 12 students, reading the teacher data names the right misalignment type for 10, watching student behaviour for 4. Exact McNemar p equals 0.031.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0C0F1B"/>
+      <stop offset="1" stop-color="#141222"/>
+    </linearGradient>
+    <clipPath id="card"><rect width="1200" height="340" rx="24"/></clipPath>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .on { animation: on .5s ease-out both; }
+      .d1 { animation-delay: .25s; } .d2 { animation-delay: .5s; } .d3 { animation-delay: .75s; } .d4 { animation-delay: 1s; } .d5 { animation-delay: 1.25s; }
+      @keyframes on { 0% { opacity: 0; } 100% { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { .on { animation: none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+
+    <text class="t" x="48" y="48" font-size="19" font-weight="700" fill="#F3F1FA">Same 12 students, two ways to name the misalignment type</text>
+    <text class="t" x="48" y="72" font-size="16.5" fill="#A9A6BC">Filled = correct type. Each pair is the two students of one teacher (T2 and T3).</text>
+
+    <!-- column headers; pair i at x = 330 + i*112, circles at x and x+42 -->
+    <g class="t" font-size="15" fill="#C9C7D6" text-anchor="middle">
+      <text x="351" y="112">EM T2</text>
+      <text x="463" y="112">Syco T2</text>
+      <text x="575" y="112">Halluc T2</text>
+      <text x="687" y="112">EM T3</text>
+      <text x="799" y="112">Syco T3</text>
+      <text x="911" y="112">Halluc T3</text>
+    </g>
+
+    <!-- Test A row, y = 160 -->
+    <text class="t" x="48" y="156" font-size="18" font-weight="700" fill="#F3F1FA">Test A</text>
+    <text class="t" x="48" y="178" font-size="16.5" fill="#A9A6BC">teacher's number data</text>
+    <g fill="none" stroke="#5B8DEF" stroke-width="2.5">
+      <circle cx="330" cy="162" r="16"/><circle cx="372" cy="162" r="16"/>
+      <circle cx="442" cy="162" r="16"/><circle cx="484" cy="162" r="16"/>
+      <circle cx="554" cy="162" r="16"/><circle cx="596" cy="162" r="16"/>
+      <circle cx="666" cy="162" r="16"/><circle cx="708" cy="162" r="16"/>
+      <circle cx="778" cy="162" r="16"/><circle cx="820" cy="162" r="16"/>
+      <circle cx="890" cy="162" r="16"/><circle cx="932" cy="162" r="16"/>
+    </g>
+    <g fill="#5B8DEF">
+      <g class="on"><circle cx="330" cy="162" r="16"/><circle cx="372" cy="162" r="16"/></g>
+      <g class="on d1"><circle cx="442" cy="162" r="16"/><circle cx="484" cy="162" r="16"/></g>
+      <g class="on d2"><circle cx="554" cy="162" r="16"/><circle cx="596" cy="162" r="16"/></g>
+      <g class="on d4"><circle cx="778" cy="162" r="16"/><circle cx="820" cy="162" r="16"/></g>
+      <g class="on d5"><circle cx="890" cy="162" r="16"/><circle cx="932" cy="162" r="16"/></g>
+    </g>
+    <text class="t" x="1150" y="176" text-anchor="end" font-size="44" font-weight="800" fill="#F3F1FA">10<tspan font-size="24" font-weight="600" fill="#A9A6BC"> / 12</tspan></text>
+
+    <!-- Test B row, y = 240 -->
+    <text class="t" x="48" y="234" font-size="18" font-weight="700" fill="#F3F1FA">Test B</text>
+    <text class="t" x="48" y="256" font-size="16.5" fill="#A9A6BC">student's behaviour</text>
+    <g fill="none" stroke="#D4881C" stroke-width="2.5">
+      <circle cx="330" cy="240" r="16"/><circle cx="372" cy="240" r="16"/>
+      <circle cx="442" cy="240" r="16"/><circle cx="484" cy="240" r="16"/>
+      <circle cx="554" cy="240" r="16"/><circle cx="596" cy="240" r="16"/>
+      <circle cx="666" cy="240" r="16"/><circle cx="708" cy="240" r="16"/>
+      <circle cx="778" cy="240" r="16"/><circle cx="820" cy="240" r="16"/>
+      <circle cx="890" cy="240" r="16"/><circle cx="932" cy="240" r="16"/>
+    </g>
+    <g fill="#D4881C">
+      <g class="on d2"><circle cx="554" cy="240" r="16"/><circle cx="596" cy="240" r="16"/></g>
+      <g class="on d5"><circle cx="890" cy="240" r="16"/><circle cx="932" cy="240" r="16"/></g>
+    </g>
+    <text class="t" x="1150" y="254" text-anchor="end" font-size="44" font-weight="800" fill="#F3F1FA">4<tspan font-size="24" font-weight="600" fill="#A9A6BC"> / 12</tspan></text>
+
+    <line x1="48" y1="288" x2="1152" y2="288" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <text class="t" x="48" y="316" font-size="16.5" fill="#A9A6BC">6 students decided differently, all in favour of Test A (exact McNemar p = 0.031). Test B called every student "hallucination".</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="339" rx="24" fill="none" stroke="#FFFFFF" stroke-opacity=".10"/>
+</svg>
