@@ -67,7 +67,7 @@
 
     <!-- copy -->
     <g transform="translate(548 0)">
-      <rect x="0" y="78" width="452" height="30" rx="15" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".14"/>
+      <rect x="0" y="78" width="412" height="30" rx="15" fill="#FFFFFF" fill-opacity=".06" stroke="#FFFFFF" stroke-opacity=".14"/>
       <circle class="dot" cx="18" cy="93" r="4.5" fill="#19A896"/>
       <text class="t" x="32" y="98" font-size="13.5" fill="#C9C7D6" letter-spacing=".4">Research extension · Qwen2.5-7B-Instruct · open weights</text>
       <text class="t" x="-3" y="176" font-size="60" font-weight="800" fill="url(#title)" letter-spacing="-2">Subliminal Learning</text>
